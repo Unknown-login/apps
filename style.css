@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Felipa&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&family=Playwrite+GB+J+Guides:ital@0;1&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap');
+
+body{
+    background-image:linear-gradient(black, darkred, black);
+    font-family:Raleway ;
+    color:white;
+    text-shadow:2px 2px 2px black;
+}
+
+#download-btn{
+    font-family:Raleway;
+    text-decoration:none;
+    background-color:black;
+    color:white;
+    border-radius:9px;
+    font-size:25px;
+    padding:5px;
+    border:3px solid green;
+    
+}
+#download-btn:hover{
+    color:green;
+    background-color:yellow;
+}
+
+#download-btn:visited{
+    text-decoration:none;
+}
+#app{
+    border-radius:4px;
+    border: 3px solid white;
+}
